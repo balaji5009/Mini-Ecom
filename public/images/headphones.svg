@@ -1,0 +1,33 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#f8fafc"/>
+  
+  <!-- Headband -->
+  <path d="M120 150 C120 100, 160 60, 200 60 C240 60, 280 100, 280 150" stroke="#1f2937" stroke-width="8" fill="none"/>
+  <path d="M115 145 C115 95, 155 55, 200 55 C245 55, 285 95, 285 155" stroke="#374151" stroke-width="4" fill="none"/>
+  
+  <!-- Left Ear Cup -->
+  <circle cx="130" cy="200" r="45" fill="#1f2937"/>
+  <circle cx="130" cy="200" r="35" fill="#374151"/>
+  <circle cx="130" cy="200" r="25" fill="#4b5563"/>
+  <circle cx="130" cy="200" r="15" fill="#6b7280"/>
+  
+  <!-- Right Ear Cup -->
+  <circle cx="270" cy="200" r="45" fill="#1f2937"/>
+  <circle cx="270" cy="200" r="35" fill="#374151"/>
+  <circle cx="270" cy="200" r="25" fill="#4b5563"/>
+  <circle cx="270" cy="200" r="15" fill="#6b7280"/>
+  
+  <!-- Connecting Arms -->
+  <rect x="125" y="145" width="10" height="30" fill="#1f2937" rx="5"/>
+  <rect x="265" y="145" width="10" height="30" fill="#1f2937" rx="5"/>
+  
+  <!-- Brand Logo -->
+  <circle cx="200" cy="80" r="8" fill="#3b82f6"/>
+  
+  <!-- Sound Waves -->
+  <path d="M90 180 C85 185, 85 215, 90 220" stroke="#3b82f6" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M80 170 C70 180, 70 220, 80 230" stroke="#3b82f6" stroke-width="2" fill="none" opacity="0.4"/>
+  
+  <path d="M310 180 C315 185, 315 215, 310 220" stroke="#3b82f6" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M320 170 C330 180, 330 220, 320 230" stroke="#3b82f6" stroke-width="2" fill="none" opacity="0.4"/>
+</svg>
